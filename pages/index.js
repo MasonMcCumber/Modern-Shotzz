@@ -7,7 +7,6 @@ import Script from 'dangerous-html/react'
 import Navigation from '../components/navigation'
 import TqScrollScene from '../components/tq-scroll-scene'
 import TqMotion from '../components/tq-motion'
-import Footer from '../components/footer'
 
 const Home = (props) => {
   return (
@@ -602,7 +601,6 @@ filterPills.forEach(function(pill) {
             ></Script>
           </div>
         </div>
-        <Footer></Footer>
       </div>
       <style jsx>
         {`

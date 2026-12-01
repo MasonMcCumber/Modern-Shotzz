@@ -6,7 +6,6 @@ import Script from 'dangerous-html/react'
 
 import Navigation from '../components/navigation'
 import TqMotion from '../components/tq-motion'
-import Footer from '../components/footer'
 
 const Festivals = (props) => {
   return (
@@ -760,7 +759,6 @@ const Festivals = (props) => {
             ></Script>
           </div>
         </div>
-        <Footer></Footer>
       </div>
       <style jsx>
         {`

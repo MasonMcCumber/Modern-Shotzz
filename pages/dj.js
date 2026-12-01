@@ -6,7 +6,6 @@ import Script from 'dangerous-html/react'
 
 import Navigation from '../components/navigation'
 import TqMotion from '../components/tq-motion'
-import Footer from '../components/footer'
 
 const Dj = (props) => {
   return (
@@ -318,7 +317,6 @@ const Dj = (props) => {
             ></Script>
           </div>
         </div>
-        <Footer></Footer>
       </div>
       <style jsx>
         {`
