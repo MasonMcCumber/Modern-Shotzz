@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chubby-dapper-caribou-6a2wqi.teleporthq.site/sitemap.xml
